@@ -15,7 +15,8 @@ ENV POETRY_NO_INTERACTION=1
 ENV POETRY_VIRTUALENVS_IN_PROJECT=1
 
 # Install Poetry
-RUN curl -sSL https://install.python-poetry.org | python3 -
+ADD https://install.python-poetry.org /tmp/install-poetry.py
+RUN python /tmp/install-poetry.py && rm /tmp/install-poetry.py
 
 # Install build dependencies
 RUN apt-get -y update && apt-get install -y default-libmysqlclient-dev build-essential pkg-config && rm -rf /var/lib/apt/lists/*
