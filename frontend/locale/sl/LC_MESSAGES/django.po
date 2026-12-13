@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-10 12:45+0200\n"
+"POT-Creation-Date: 2026-12-13 13:49+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -172,10 +172,48 @@ msgstr ""
 "repozitorij Storži, kjer se lahko izvajajo na jelki."
 
 #: .\frontend\templates\frontend\about.html:94
+msgid ""
+"For users who already know Python but do not have experience with Git, we "
+"also developed a browser-based Python IDE called <a href=\"https://github."
+"com/Jelka-FMF/Jelkonda\" target=\"_blank\">Jelkonda</a>. Unlike most online "
+"IDEs, Jelkonda does not execute the code on the server, but instead uses "
+"Pyodide to run Python directly in the browser using WebAssembly (WASM). For "
+"code editing, it usees Monaco Editor, the same editor that powers Visual "
+"Studio Code. Like Jelkly, Jelkonda also provides a 3D simulation of the "
+"tree, and supports submitting patterns directly to the server."
+msgstr ""
+"Za uporabnike, ki že znajo programirati v Pythonu, vendar še nimajo izkušenj "
+"z Gitom, smo razvili spletno okolje za programiranje v Pythonu, imenovano <a "
+"href=\"https://github.com/Jelka-FMF/Jelkonda\" target=\"_blank\">Jelkonda</"
+"a>. Za razliko od večine spletnih okolij za programiranje, Jelkonda ne "
+"izvaja kode na strežniku, temveč uporablja knjižnico Pyodide, ki omogoča "
+"izvajanje Pythona neposredno v brskalniku z uporabo WebAssembly (WASM). Za "
+"urejanje kode uporablja Monaco Editor, isti urejevalnik, ki poganja tudi "
+"Visual Studio Code. Tako kot Jelkly, tudi Jelkonda omogoča prikaz 3D "
+"simulacije jelke in podpira neposredno oddajo vzorcev na strežnik."
+
+#: .\frontend\templates\frontend\about.html:104
+msgid ""
+"For fun, we also created <a href=\"https://github.com/Jelka-FMF/Jelcraft\" "
+"target=\"_blank\">Jelcraft</a>, a custom Minecraft server for visualization "
+"of Jelka FMF patterns. It is built using Minestom, an open-source "
+"reimplementation of the Minecraft server protocol. It communicates with "
+"Veter and Jelkob to get the current state of the tree in real-time, and "
+"displays it using colored entities on the correct positions in the Minecraft "
+"world."
+msgstr ""
+"Za popestritev smo ustvarili tudi <a href=\"https://github.com/Jelka-FMF/"
+"Jelcraft\" target=\"_blank\">Jelcraft</a>, Minecraft strežnik po meri, ki "
+"omogoča vizualizacijo vzorcev na Jelki FMF. Uporablja Minestom, odprtokodno "
+"reimplementacijo Minecraft protokola, in komunicira z Vetrom in Jelkobom, da "
+"dobi trenutno stanje jelke v realnem času. Lučke nato prikaže kot barvne "
+"krogle na ustreznih položajih v Minecraft svetu."
+
+#: .\frontend\templates\frontend\about.html:113
 msgid "Contributing Patterns"
 msgstr "Prispevanje vzorcev"
 
-#: .\frontend\templates\frontend\about.html:96
+#: .\frontend\templates\frontend\about.html:115
 msgid ""
 "If you would like to contribute your own pattern for running on Jelka FMF "
 "and already have programming knowledge, please check out the <a "
@@ -188,36 +226,44 @@ msgstr ""
 "Storzi\" target=\"_blank\">Storži</a>, ki vsebuje že obstoječe vzorce in "
 "navodila za oddajo lastnih vzorcev v različnih programskih jezikih."
 
-#: .\frontend\templates\frontend\about.html:104
+#: .\frontend\templates\frontend\about.html:123
 msgid ""
 "If you would like to submit a pattern but do not have programming knowledge "
 "yet, you can check out <a href=\"https://jelkly.fmf.uni-lj.si/docs/\" "
 "target=\"_blank\">Jelkly</a>, a Scratch-like visual programming tool for "
 "creating and submitting your own Jelka FMF patterns. It is easy to use even "
 "for beginners and people without programming knowledge, as it allows you to "
-"easily build programs using visual blocks."
+"easily build programs using visual blocks. Alternatively, if you know "
+"Python, you can use <a href=\"https://jelkonda.fmf.uni-lj.si/\" "
+"target=\"_blank\">Jelkonda</a>, our browser-based Python IDE for creating "
+"and submitting your Jelka FMF patterns. It does not require any additional "
+"software installation or knowledge of Git."
 msgstr ""
 "Če želite oddati vzorec, ampak še nimate znanja programiranja, si oglejte <a "
 "href=\"https://jelkly.fmf.uni-lj.si/docs/\" target=\"_blank\">Jelkly</a>, "
 "Scratchu podobno orodje za vizualno programiranje, s katerim lahko enostavno "
 "ustvarite in oddate svoje vzorce za Jelko FMF. Uporaba je preprosta tudi za "
 "začetnike in ljudi brez znanja programiranja, saj omogoča enostavno "
-"sestavljanje programov z uporabo vizualnih blokov."
+"sestavljanje programov z uporabo vizualnih blokov. Če pa že znate "
+"programirati v Pythonu, lahko uporabite <a href=\"https://jelkonda.fmf.uni-"
+"lj.si/\" target=\"_blank\">Jelkondo</a>, naše spletno okolje za "
+"programiranje in oddajanje vzorcev v Pythonu. Ne zahteva nobene dodatne "
+"namestitve programske opreme ali znanja o Gitu."
 
-#: .\frontend\templates\frontend\about.html:116
-#: .\frontend\templates\frontend\about.html:117
-#: .\frontend\templates\frontend\about.html:118
-#: .\frontend\templates\frontend\about.html:119
-#: .\frontend\templates\frontend\about.html:120
-#: .\frontend\templates\frontend\about.html:121
+#: .\frontend\templates\frontend\about.html:138
+#: .\frontend\templates\frontend\about.html:139
+#: .\frontend\templates\frontend\about.html:140
+#: .\frontend\templates\frontend\about.html:141
+#: .\frontend\templates\frontend\about.html:142
+#: .\frontend\templates\frontend\about.html:143
 msgid "Photo of the Jelka FMF Christmas tree"
 msgstr "Fotografija novoletne jelke Jelka FMF"
 
-#: .\frontend\templates\frontend\about.html:125
+#: .\frontend\templates\frontend\about.html:147
 msgid "Previous"
 msgstr "Nazaj"
 
-#: .\frontend\templates\frontend\about.html:129
+#: .\frontend\templates\frontend\about.html:151
 msgid "Next"
 msgstr "Naprej"
 

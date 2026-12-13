@@ -90,6 +90,25 @@
           review them, convert them to JavaScript, and add them to the Storži repository, where they can run on the tree.
         {% endblocktrans %}
       </p>
+      <p>
+        {% blocktrans trimmed %}
+          For users who already know Python but do not have experience with Git, we also developed a browser-based
+          Python IDE called <a href="https://github.com/Jelka-FMF/Jelkonda" target="_blank">Jelkonda</a>. Unlike most
+          online IDEs, Jelkonda does not execute the code on the server, but instead uses Pyodide to run Python
+          directly in the browser using WebAssembly (WASM). For code editing, it usees Monaco Editor, the same
+          editor that powers Visual Studio Code. Like Jelkly, Jelkonda also provides a 3D simulation of the tree,
+          and supports submitting patterns directly to the server.
+        {% endblocktrans %}
+      </p>
+      <p>
+        {% blocktrans trimmed %}
+          For fun, we also created <a href="https://github.com/Jelka-FMF/Jelcraft" target="_blank">Jelcraft</a>,
+          a custom Minecraft server for visualization of Jelka FMF patterns. It is built using Minestom, an open-source
+          reimplementation of the Minecraft server protocol. It communicates with Veter and Jelkob to get the current
+          state of the tree in real-time, and displays it using colored entities on the correct positions in the
+          Minecraft world.
+        {% endblocktrans %}
+      </p>
 
       <h2>{% trans "Contributing Patterns" %}</h2>
       <p>
@@ -106,6 +125,9 @@
           <a href="https://jelkly.fmf.uni-lj.si/docs/" target="_blank">Jelkly</a>, a Scratch-like visual programming tool
           for creating and submitting your own Jelka FMF patterns. It is easy to use even for beginners and people
           without programming knowledge, as it allows you to easily build programs using visual blocks.
+          Alternatively, if you know Python, you can use <a href="https://jelkonda.fmf.uni-lj.si/" target="_blank">Jelkonda</a>,
+          our browser-based Python IDE for creating and submitting your Jelka FMF patterns. It does not require any
+          additional software installation or knowledge of Git.
         {% endblocktrans %}
       </p>
     </div>
