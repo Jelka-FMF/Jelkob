@@ -56,6 +56,7 @@ INSTALLED_APPS = [
     "django.contrib.sitemaps",
     "django.contrib.staticfiles",
     # Third-party apps
+    "django_prometheus",
     "django_filters",
     "django_eventstream",
     "rest_framework",
@@ -72,6 +73,8 @@ INSTALLED_APPS = [
 ]
 
 MIDDLEWARE = [
+    # Prometheus before middleware
+    "django_prometheus.middleware.PrometheusBeforeMiddleware",
     # CORS middlewares
     "corsheaders.middleware.CorsMiddleware",
     # Django middlewares
@@ -85,6 +88,8 @@ MIDDLEWARE = [
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
     # Third-party middlewares
     "simple_history.middleware.HistoryRequestMiddleware",
+    # Prometheus after middleware
+    "django_prometheus.middleware.PrometheusAfterMiddleware",
 ]
 
 ROOT_URLCONF = "jelkob.urls"

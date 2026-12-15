@@ -8,3 +8,4 @@ class RunnerConfig(AppConfig):
 
     def ready(self):
         from . import signals  # noqa: F401
+        from . import metrics  # noqa: F401

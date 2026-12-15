@@ -31,6 +31,7 @@ urlpatterns = [
     path("runner/", include("runner.urls")),
     path("editor/", include("editor.urls")),
     path("", include("frontend.urls")),
+    path("", include("django_prometheus.urls")),
 ]
 
 urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

@@ -8,6 +8,12 @@ from rest_framework import permissions, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 
+from .metrics import (
+    RUNNER_EVENTS,
+    RUNNER_LAST_PING,
+    RUNNER_LAST_STARTED,
+    RUNNER_LAST_STOPPED,
+)
 from .models import Pattern, State
 from .serializers import (
     EmptySerializer,
@@ -77,10 +83,12 @@ class StateViewSet(viewsets.GenericViewSet):
         serializer = self.get_serializer(data=request.data)
         serializer.is_valid(raise_exception=True)
 
+        now = datetime.now()
+
         state = State.get_solo()
         state.current_pattern = serializer.validated_data["pattern"]
         state.current_pattern_started = serializer.validated_data["started"]
-        state.runner_last_active = datetime.now()
+        state.runner_last_active = now
         state.save()
 
         send_event(
@@ -93,6 +101,9 @@ class StateViewSet(viewsets.GenericViewSet):
             },
         )
 
+        RUNNER_EVENTS.labels(event="started").inc()
+        RUNNER_LAST_STARTED.set(now.timestamp())
+
         return Response({"status": "OK"})
 
     @action(detail=False, methods=["post"], serializer_class=StateStoppedSerializer)
@@ -100,13 +111,18 @@ class StateViewSet(viewsets.GenericViewSet):
         serializer = self.get_serializer(data=request.data)
         serializer.is_valid(raise_exception=True)
 
+        now = datetime.now()
+
         state = State.get_solo()
         state.current_pattern = None
         state.current_pattern_started = None
-        state.runner_last_active = datetime.now()
+        state.runner_last_active = now
         state.save()
 
         send_event("status", "stopped", None)
+
+        RUNNER_EVENTS.labels(event="stopped").inc()
+        RUNNER_LAST_STOPPED.set(now.timestamp())
 
         return Response({"status": "OK"})
 
@@ -115,9 +131,14 @@ class StateViewSet(viewsets.GenericViewSet):
         serializer = self.get_serializer(data=request.data)
         serializer.is_valid(raise_exception=True)
 
+        now = datetime.now()
+
         state = State.get_solo()
-        state.runner_last_active = datetime.now()
+        state.runner_last_active = now
         state.save()
+
+        RUNNER_EVENTS.labels(event="ping").inc()
+        RUNNER_LAST_PING.set(now.timestamp())
 
         return Response({"status": "OK"})
 
