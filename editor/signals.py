@@ -9,7 +9,7 @@ from django.urls import reverse
 from django.utils import translation
 from django.utils.translation import gettext as _
 
-from .models import Submission
+from .models import PXTProject, PythonProject, Submission
 
 
 @receiver(post_save, sender=Submission)
@@ -29,7 +29,14 @@ async def submission_post_save(sender, instance, created, **kwargs):
         if instance.school:
             fields.append({"name": _("School"), "value": instance.school})
 
-        title = _("New pattern has been submitted!")
+        project = instance.project
+
+        if isinstance(project, PXTProject):
+            title = _("New Jelkly project has been submitted!")
+        elif isinstance(project, PythonProject):
+            title = _("New Jelkonda project has been submitted!")
+        else:
+            title = _("New pattern has been submitted!")
 
         view_label = _("View Submission")
         manage_label = _("Manage Submission")
