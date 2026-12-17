@@ -1,3 +1,6 @@
+from functools import partial
+from itertools import product
+
 from django_eventstream.views import get_listener_manager
 from prometheus_client import Counter, Gauge
 
@@ -57,18 +60,16 @@ def count_patterns(enabled, visible):
 
 
 def count_duration():
-    return sum(
-        duration or Config.get_solo().default_duration
-        for duration in Pattern.objects.filter(enabled=True).values_list("duration", flat=True)
-    )
+    default = Config.get_solo().default_duration
+    durations = Pattern.objects.filter(enabled=True).values_list("duration", flat=True)
+    return sum(duration or default for duration in durations)
 
 
-for enabled in (True, False):
-    for visible in (True, False):
-        RUNNER_PATTERNS.labels(
-            str(enabled).lower(),
-            str(visible).lower(),
-        ).set_function(lambda enabled=enabled, visible=visible: count_patterns(enabled, visible))
+for enabled, visible in product((True, False), repeat=2):
+    RUNNER_PATTERNS.labels(
+        str(enabled).lower(),
+        str(visible).lower(),
+    ).set_function(partial(count_patterns, enabled, visible))
 
 RUNNER_DURATION.set_function(count_duration)
 
