@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 13:49+0100\n"
+"POT-Creation-Date: 2026-12-25 13:31+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -56,16 +56,24 @@ msgstr ""
 #: .\frontend\templates\frontend\about.html:37
 msgid ""
 "You can check the project's source code on <a href=\"https://github.com/"
-"Jelka-FMF\" target=\"_blank\">GitHub</a>."
+"Jelka-FMF\" target=\"_blank\">GitHub</a>. Our visual pattern editor is "
+"available at <a href=\"https://jelkly.fmf.uni-lj.si/\" "
+"target=\"_blank\">jelkly.fmf.uni-lj.si</a> and our browser-based Python IDE "
+"for patterns is available at <a href=\"https://jelkonda.fmf.uni-lj.si/\" "
+"target=\"_blank\">jelkonda.fmf.uni-lj.si</a>."
 msgstr ""
 "Izvorno kodo projekta si lahko ogledate na <a href=\"https://github.com/"
-"Jelka-FMF\" target=\"_blank\">GitHubu</a>."
+"Jelka-FMF\" target=\"_blank\">GitHubu</a>. Naš vizualni urejevalnik vzorcev "
+"je na voljo na <a href=\"https://jelkly.fmf.uni-lj.si/\" "
+"target=\"_blank\">jelkly.fmf.uni-lj.si</a>, naše spletno okolje za "
+"programiranje v Pythonu pa na <a href=\"https://jelkonda.fmf.uni-lj.si/\" "
+"target=\"_blank\">jelkonda.fmf.uni-lj.si</a>."
 
-#: .\frontend\templates\frontend\about.html:42
+#: .\frontend\templates\frontend\about.html:44
 msgid "How it Works"
 msgstr "Kako deluje"
 
-#: .\frontend\templates\frontend\about.html:44
+#: .\frontend\templates\frontend\about.html:46
 msgid ""
 "Our tree consists of multiple components that work together to create a "
 "programmable Christmas tree. The tree itself is controlled by a Raspberry "
@@ -94,7 +102,7 @@ msgstr ""
 "target=\"_blank\">Veter</a> pošilja nazaj na strežnik, da so lahko prikazani "
 "v simulaciji na glavni spletni strani."
 
-#: .\frontend\templates\frontend\about.html:57
+#: .\frontend\templates\frontend\about.html:59
 msgid ""
 "The main server, called <a href=\"https://github.com/Jelka-FMF/Jelkob\" "
 "target=\"_blank\">Jelkob</a>, hosts the project website, the pattern "
@@ -112,7 +120,7 @@ msgstr ""
 "stran prikazuje tudi seznam razpoložljivih vzorcev, trenutno stanje jelke in "
 "simulacijo."
 
-#: .\frontend\templates\frontend\about.html:66
+#: .\frontend\templates\frontend\about.html:68
 msgid ""
 "The patterns themselves are written in various programming languages and are "
 "stored in the <a href=\"https://github.com/Jelka-FMF/Storzi\" "
@@ -132,7 +140,7 @@ msgstr ""
 "lučk na jelki in jih upravljajo tako, da želene barve lučk pošiljajo na "
 "standardni izhod."
 
-#: .\frontend\templates\frontend\about.html:76
+#: .\frontend\templates\frontend\about.html:78
 msgid ""
 "To get the 3D positions of the lights on the tree, we recorded multiple "
 "videos of the tree from multiple angles while running a calibration pattern. "
@@ -148,7 +156,7 @@ msgstr ""
 "naredili s programom, ki smo ga poimenovali <a href=\"https://github.com/"
 "Jelka-FMF/Jelkulator\" target=\"_blank\">Jelkulator</a>."
 
-#: .\frontend\templates\frontend\about.html:84
+#: .\frontend\templates\frontend\about.html:86
 msgid ""
 "Another big part of the project is <a href=\"https://github.com/Jelka-FMF/"
 "Jelkly\" target=\"_blank\">Jelkly</a>, a Scratch-like visual programming "
@@ -171,7 +179,7 @@ msgstr ""
 "na strežnik, kjer jih pregledamo, pretvorimo v JavaScript in dodamo v "
 "repozitorij Storži, kjer se lahko izvajajo na jelki."
 
-#: .\frontend\templates\frontend\about.html:94
+#: .\frontend\templates\frontend\about.html:96
 msgid ""
 "For users who already know Python but do not have experience with Git, we "
 "also developed a browser-based Python IDE called <a href=\"https://github."
@@ -192,7 +200,7 @@ msgstr ""
 "Visual Studio Code. Tako kot Jelkly, tudi Jelkonda omogoča prikaz 3D "
 "simulacije jelke in podpira neposredno oddajo vzorcev na strežnik."
 
-#: .\frontend\templates\frontend\about.html:104
+#: .\frontend\templates\frontend\about.html:106
 msgid ""
 "For fun, we also created <a href=\"https://github.com/Jelka-FMF/Jelcraft\" "
 "target=\"_blank\">Jelcraft</a>, a custom Minecraft server for visualization "
@@ -209,11 +217,11 @@ msgstr ""
 "dobi trenutno stanje jelke v realnem času. Lučke nato prikaže kot barvne "
 "krogle na ustreznih položajih v Minecraft svetu."
 
-#: .\frontend\templates\frontend\about.html:113
+#: .\frontend\templates\frontend\about.html:115
 msgid "Contributing Patterns"
 msgstr "Prispevanje vzorcev"
 
-#: .\frontend\templates\frontend\about.html:115
+#: .\frontend\templates\frontend\about.html:117
 msgid ""
 "If you would like to contribute your own pattern for running on Jelka FMF "
 "and already have programming knowledge, please check out the <a "
@@ -226,7 +234,7 @@ msgstr ""
 "Storzi\" target=\"_blank\">Storži</a>, ki vsebuje že obstoječe vzorce in "
 "navodila za oddajo lastnih vzorcev v različnih programskih jezikih."
 
-#: .\frontend\templates\frontend\about.html:123
+#: .\frontend\templates\frontend\about.html:125
 msgid ""
 "If you would like to submit a pattern but do not have programming knowledge "
 "yet, you can check out <a href=\"https://jelkly.fmf.uni-lj.si/docs/\" "
@@ -250,20 +258,22 @@ msgstr ""
 "programiranje in oddajanje vzorcev v Pythonu. Ne zahteva nobene dodatne "
 "namestitve programske opreme ali znanja o Gitu."
 
-#: .\frontend\templates\frontend\about.html:138
-#: .\frontend\templates\frontend\about.html:139
 #: .\frontend\templates\frontend\about.html:140
 #: .\frontend\templates\frontend\about.html:141
 #: .\frontend\templates\frontend\about.html:142
 #: .\frontend\templates\frontend\about.html:143
+#: .\frontend\templates\frontend\about.html:144
+#: .\frontend\templates\frontend\about.html:145
+#: .\frontend\templates\frontend\about.html:146
+#: .\frontend\templates\frontend\about.html:147
 msgid "Photo of the Jelka FMF Christmas tree"
 msgstr "Fotografija novoletne jelke Jelka FMF"
 
-#: .\frontend\templates\frontend\about.html:147
+#: .\frontend\templates\frontend\about.html:151
 msgid "Previous"
 msgstr "Nazaj"
 
-#: .\frontend\templates\frontend\about.html:151
+#: .\frontend\templates\frontend\about.html:155
 msgid "Next"
 msgstr "Naprej"
 

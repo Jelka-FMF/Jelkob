@@ -36,6 +36,8 @@
       <p>
         {% blocktrans trimmed %}
           You can check the project's source code on <a href="https://github.com/Jelka-FMF" target="_blank">GitHub</a>.
+          Our visual pattern editor is available at <a href="https://jelkly.fmf.uni-lj.si/" target="_blank">jelkly.fmf.uni-lj.si</a>
+          and our browser-based Python IDE for patterns is available at <a href="https://jelkonda.fmf.uni-lj.si/" target="_blank">jelkonda.fmf.uni-lj.si</a>.
         {% endblocktrans %}
       </p>
 
@@ -135,12 +137,14 @@
     <div class="col-lg-4 pb-2">
       <div id="tree-gallery" class="carousel slide">
         <div class="carousel-inner">
-          {% usemacro image "frontend/images/christmas-tree-01.jpg" _("Photo of the Jelka FMF Christmas tree") True %}
+          {% usemacro image "frontend/images/christmas-tree-01.jpg" _("Photo of the Jelka FMF Christmas tree") %}
           {% usemacro image "frontend/images/christmas-tree-02.jpg" _("Photo of the Jelka FMF Christmas tree") %}
           {% usemacro image "frontend/images/christmas-tree-03.jpg" _("Photo of the Jelka FMF Christmas tree") %}
-          {% usemacro image "frontend/images/christmas-tree-04.jpg" _("Photo of the Jelka FMF Christmas tree") %}
+          {% usemacro image "frontend/images/christmas-tree-04.jpg" _("Photo of the Jelka FMF Christmas tree") True %}
           {% usemacro image "frontend/images/christmas-tree-05.jpg" _("Photo of the Jelka FMF Christmas tree") %}
           {% usemacro image "frontend/images/christmas-tree-06.jpg" _("Photo of the Jelka FMF Christmas tree") %}
+          {% usemacro image "frontend/images/christmas-tree-07.jpg" _("Photo of the Jelka FMF Christmas tree") %}
+          {% usemacro image "frontend/images/christmas-tree-08.jpg" _("Photo of the Jelka FMF Christmas tree") %}
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#tree-gallery" data-bs-slide="prev">
           <span class="carousel-control-prev-icon" aria-hidden="true"></span>
